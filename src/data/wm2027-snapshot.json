@@ -1,0 +1,3364 @@
+{
+  "slots": [
+    {
+      "section": 1,
+      "slot": 1,
+      "drawPos": 1,
+      "name": "Luke Littler",
+      "country": "ENG",
+      "seed": 1,
+      "qualifier": false,
+      "avg": 102.1,
+      "score": 3
+    },
+    {
+      "section": 1,
+      "slot": 2,
+      "drawPos": 2,
+      "name": "Christian Kist",
+      "country": "NED",
+      "seed": null,
+      "qualifier": false,
+      "avg": 91.75,
+      "score": 0
+    },
+    {
+      "section": 1,
+      "slot": 3,
+      "drawPos": 3,
+      "name": "Maik Kuivenhoven",
+      "country": "NED",
+      "seed": null,
+      "qualifier": false,
+      "avg": 83.49,
+      "score": 2
+    },
+    {
+      "section": 1,
+      "slot": 4,
+      "drawPos": 4,
+      "name": "Adam Sevada",
+      "country": "USA",
+      "seed": null,
+      "qualifier": true,
+      "avg": 87.51,
+      "score": 3
+    },
+    {
+      "section": 1,
+      "slot": 5,
+      "drawPos": 5,
+      "name": "Joe Cullen",
+      "country": "ENG",
+      "seed": 32,
+      "qualifier": false,
+      "avg": 96.96,
+      "score": 3
+    },
+    {
+      "section": 1,
+      "slot": 6,
+      "drawPos": 6,
+      "name": "Tommy Morris",
+      "country": "ENG",
+      "seed": null,
+      "qualifier": false,
+      "avg": 91.54,
+      "score": 1
+    },
+    {
+      "section": 1,
+      "slot": 7,
+      "drawPos": 7,
+      "name": "Scott Williams",
+      "country": "ENG",
+      "seed": null,
+      "qualifier": false,
+      "avg": 93.59,
+      "score": 3
+    },
+    {
+      "section": 1,
+      "slot": 8,
+      "drawPos": 8,
+      "name": "Jeffrey de Zwaan",
+      "country": "NED",
+      "seed": null,
+      "qualifier": true,
+      "avg": 85.27,
+      "score": 0
+    },
+    {
+      "section": 1,
+      "slot": 9,
+      "drawPos": 9,
+      "name": "Chris Dobey",
+      "country": "ENG",
+      "seed": 16,
+      "qualifier": false,
+      "avg": 96.58,
+      "score": 2
+    },
+    {
+      "section": 1,
+      "slot": 10,
+      "drawPos": 10,
+      "name": "Cor Dekker",
+      "country": "NOR",
+      "seed": null,
+      "qualifier": true,
+      "avg": 91.98,
+      "score": 3
+    },
+    {
+      "section": 1,
+      "slot": 11,
+      "drawPos": 11,
+      "name": "Ian White",
+      "country": "ENG",
+      "seed": null,
+      "qualifier": false,
+      "avg": 96.39,
+      "score": 3
+    },
+    {
+      "section": 1,
+      "slot": 12,
+      "drawPos": 12,
+      "name": "Kam Weng Cheng",
+      "country": "MAC",
+      "seed": null,
+      "qualifier": true,
+      "avg": 85.97,
+      "score": 0
+    },
+    {
+      "section": 1,
+      "slot": 13,
+      "drawPos": 13,
+      "name": "Kevin Doets",
+      "country": "NED",
+      "seed": 17,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 1,
+      "slot": 14,
+      "drawPos": 14,
+      "name": "Dawid Herberg",
+      "country": "POL",
+      "seed": null,
+      "qualifier": true,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 1,
+      "slot": 15,
+      "drawPos": 15,
+      "name": "Connor Scutt",
+      "country": "ENG",
+      "seed": null,
+      "qualifier": false,
+      "avg": 100.1,
+      "score": 3
+    },
+    {
+      "section": 1,
+      "slot": 16,
+      "drawPos": 16,
+      "name": "Carl Wilson",
+      "country": "ENG",
+      "seed": null,
+      "qualifier": true,
+      "avg": 80.76,
+      "score": 1
+    },
+    {
+      "section": 2,
+      "slot": 1,
+      "drawPos": 17,
+      "name": "James Wade",
+      "country": "ENG",
+      "seed": 8,
+      "qualifier": false,
+      "avg": 83.34,
+      "score": 0
+    },
+    {
+      "section": 2,
+      "slot": 2,
+      "drawPos": 18,
+      "name": "Beau Greaves",
+      "country": "ENG",
+      "seed": null,
+      "qualifier": false,
+      "avg": 94.81,
+      "score": 3
+    },
+    {
+      "section": 2,
+      "slot": 3,
+      "drawPos": 19,
+      "name": "Gabriel Clemens",
+      "country": "GER",
+      "seed": null,
+      "qualifier": false,
+      "avg": 89.86,
+      "score": 3
+    },
+    {
+      "section": 2,
+      "slot": 4,
+      "drawPos": 20,
+      "name": "Mal Cuming",
+      "country": "AUS",
+      "seed": null,
+      "qualifier": true,
+      "avg": 92.18,
+      "score": 2
+    },
+    {
+      "section": 2,
+      "slot": 5,
+      "drawPos": 21,
+      "name": "Cameron Menzies",
+      "country": "SCO",
+      "seed": 25,
+      "qualifier": false,
+      "avg": 88.57,
+      "score": 0
+    },
+    {
+      "section": 2,
+      "slot": 6,
+      "drawPos": 22,
+      "name": "Jack Drayton",
+      "country": "ENG",
+      "seed": null,
+      "qualifier": true,
+      "avg": 89.84,
+      "score": 3
+    },
+    {
+      "section": 2,
+      "slot": 7,
+      "drawPos": 23,
+      "name": "Jeffrey de Graaf",
+      "country": "SWE",
+      "seed": null,
+      "qualifier": false,
+      "avg": 94.98,
+      "score": 3
+    },
+    {
+      "section": 2,
+      "slot": 8,
+      "drawPos": 24,
+      "name": "David Fidler",
+      "country": "CZE",
+      "seed": null,
+      "qualifier": true,
+      "avg": 86.31,
+      "score": 0
+    },
+    {
+      "section": 2,
+      "slot": 9,
+      "drawPos": 25,
+      "name": "Nathan Aspinall",
+      "country": "ENG",
+      "seed": 9,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 2,
+      "slot": 10,
+      "drawPos": 26,
+      "name": "Jimmy van Schie",
+      "country": "NED",
+      "seed": null,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 2,
+      "slot": 11,
+      "drawPos": 27,
+      "name": "Callan Rydz",
+      "country": "ENG",
+      "seed": null,
+      "qualifier": false,
+      "avg": 93.24,
+      "score": 3
+    },
+    {
+      "section": 2,
+      "slot": 12,
+      "drawPos": 28,
+      "name": "Kaya Baysal",
+      "country": "TUR",
+      "seed": null,
+      "qualifier": true,
+      "avg": 92.91,
+      "score": 0
+    },
+    {
+      "section": 2,
+      "slot": 13,
+      "drawPos": 29,
+      "name": "Rob Cross",
+      "country": "ENG",
+      "seed": 24,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 2,
+      "slot": 14,
+      "drawPos": 30,
+      "name": "Derek Coulson",
+      "country": "WAL",
+      "seed": null,
+      "qualifier": true,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 2,
+      "slot": 15,
+      "drawPos": 31,
+      "name": "Ricardo Pietreczko",
+      "country": "GER",
+      "seed": null,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 2,
+      "slot": 16,
+      "drawPos": 32,
+      "name": "Daniel Klose",
+      "country": "GER",
+      "seed": null,
+      "qualifier": true,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 3,
+      "slot": 1,
+      "drawPos": 33,
+      "name": "Luke Humphries",
+      "country": "ENG",
+      "seed": 4,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 3,
+      "slot": 2,
+      "drawPos": 34,
+      "name": "Owen Bates",
+      "country": "ENG",
+      "seed": null,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 3,
+      "slot": 3,
+      "drawPos": 35,
+      "name": "Bradley Brooks",
+      "country": "ENG",
+      "seed": null,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 3,
+      "slot": 4,
+      "drawPos": 36,
+      "name": "Paul Krohne",
+      "country": "GER",
+      "seed": null,
+      "qualifier": true,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 3,
+      "slot": 5,
+      "drawPos": 37,
+      "name": "William O'Connor",
+      "country": "IRL",
+      "seed": 29,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 3,
+      "slot": 6,
+      "drawPos": 38,
+      "name": "Lihao Wen",
+      "country": "CHN",
+      "seed": null,
+      "qualifier": true,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 3,
+      "slot": 7,
+      "drawPos": 39,
+      "name": "Ritchie Edhouse",
+      "country": "ENG",
+      "seed": null,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 3,
+      "slot": 8,
+      "drawPos": 40,
+      "name": "Darius Labanauskas",
+      "country": "LTU",
+      "seed": null,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 3,
+      "slot": 9,
+      "drawPos": 41,
+      "name": "Josh Rock",
+      "country": "NIR",
+      "seed": 13,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 3,
+      "slot": 10,
+      "drawPos": 42,
+      "name": "Adam Gawlas",
+      "country": "CZE",
+      "seed": null,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 3,
+      "slot": 11,
+      "drawPos": 43,
+      "name": "James Hurrell",
+      "country": "ENG",
+      "seed": null,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 3,
+      "slot": 12,
+      "drawPos": 44,
+      "name": "Charlie Manby",
+      "country": "ENG",
+      "seed": null,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 3,
+      "slot": 13,
+      "drawPos": 45,
+      "name": "Jermaine Wattimena",
+      "country": "NED",
+      "seed": 20,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 3,
+      "slot": 14,
+      "drawPos": 46,
+      "name": "Jesús Salate",
+      "country": "ARG",
+      "seed": null,
+      "qualifier": true,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 3,
+      "slot": 15,
+      "drawPos": 47,
+      "name": "Ricky Evans",
+      "country": "ENG",
+      "seed": null,
+      "qualifier": true,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 3,
+      "slot": 16,
+      "drawPos": 48,
+      "name": "Darryl Pilgrim",
+      "country": "ENG",
+      "seed": null,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 4,
+      "slot": 1,
+      "drawPos": 49,
+      "name": "Jonny Clayton",
+      "country": "WAL",
+      "seed": 5,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 4,
+      "slot": 2,
+      "drawPos": 50,
+      "name": "Joe Hunt",
+      "country": "ENG",
+      "seed": null,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 4,
+      "slot": 3,
+      "drawPos": 51,
+      "name": "Cristo Reyes",
+      "country": "ESP",
+      "seed": null,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 4,
+      "slot": 4,
+      "drawPos": 52,
+      "name": "Archie Self",
+      "country": "ENG",
+      "seed": null,
+      "qualifier": true,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 4,
+      "slot": 5,
+      "drawPos": 53,
+      "name": "Andrew Gilding",
+      "country": "ENG",
+      "seed": 28,
+      "qualifier": false,
+      "avg": 96.58,
+      "score": 3
+    },
+    {
+      "section": 4,
+      "slot": 6,
+      "drawPos": 54,
+      "name": "Lok Yin Lee",
+      "country": "HKG",
+      "seed": null,
+      "qualifier": true,
+      "avg": 84.91,
+      "score": 0
+    },
+    {
+      "section": 4,
+      "slot": 7,
+      "drawPos": 55,
+      "name": "Kim Huybrechts",
+      "country": "BEL",
+      "seed": null,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 4,
+      "slot": 8,
+      "drawPos": 56,
+      "name": "Haruki Muramatsu",
+      "country": "JPN",
+      "seed": null,
+      "qualifier": true,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 4,
+      "slot": 9,
+      "drawPos": 57,
+      "name": "Martin Schindler",
+      "country": "GER",
+      "seed": 12,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 4,
+      "slot": 10,
+      "drawPos": 58,
+      "name": "Mario Vandenbogaerde",
+      "country": "BEL",
+      "seed": null,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 4,
+      "slot": 11,
+      "drawPos": 59,
+      "name": "Karel Sedláček",
+      "country": "CZE",
+      "seed": null,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 4,
+      "slot": 12,
+      "drawPos": 60,
+      "name": "David Munyua",
+      "country": "KEN",
+      "seed": null,
+      "qualifier": true,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 4,
+      "slot": 13,
+      "drawPos": 61,
+      "name": "Krzysztof Ratajski",
+      "country": "POL",
+      "seed": 21,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 4,
+      "slot": 14,
+      "drawPos": 62,
+      "name": "Jim Long",
+      "country": "CAN",
+      "seed": null,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 4,
+      "slot": 15,
+      "drawPos": 63,
+      "name": "Sebastian Białecki",
+      "country": "POL",
+      "seed": null,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 4,
+      "slot": 16,
+      "drawPos": 64,
+      "name": "Christian Perez",
+      "country": "PHI",
+      "seed": null,
+      "qualifier": true,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 5,
+      "slot": 1,
+      "drawPos": 65,
+      "name": "Gian van Veen",
+      "country": "NED",
+      "seed": 2,
+      "qualifier": false,
+      "avg": 100.95,
+      "score": 3
+    },
+    {
+      "section": 5,
+      "slot": 2,
+      "drawPos": 66,
+      "name": "Fred Krueger",
+      "country": "USA",
+      "seed": null,
+      "qualifier": true,
+      "avg": 78.02,
+      "score": 0
+    },
+    {
+      "section": 5,
+      "slot": 3,
+      "drawPos": 67,
+      "name": "Peter Wright",
+      "country": "SCO",
+      "seed": null,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 5,
+      "slot": 4,
+      "drawPos": 68,
+      "name": "Henry Coates",
+      "country": "ENG",
+      "seed": null,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 5,
+      "slot": 5,
+      "drawPos": 69,
+      "name": "Daryl Gurney",
+      "country": "NIR",
+      "seed": 31,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 5,
+      "slot": 6,
+      "drawPos": 70,
+      "name": "András Borbély",
+      "country": "HUN",
+      "seed": null,
+      "qualifier": true,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 5,
+      "slot": 7,
+      "drawPos": 71,
+      "name": "Mensur Suljović",
+      "country": "AUT",
+      "seed": null,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 5,
+      "slot": 8,
+      "drawPos": 72,
+      "name": "Stef Kosters",
+      "country": "NED",
+      "seed": null,
+      "qualifier": true,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 5,
+      "slot": 9,
+      "drawPos": 73,
+      "name": "Danny Noppert",
+      "country": "NED",
+      "seed": 15,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 5,
+      "slot": 10,
+      "drawPos": 74,
+      "name": "Brayden Hall",
+      "country": "CAN",
+      "seed": null,
+      "qualifier": true,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 5,
+      "slot": 11,
+      "drawPos": 75,
+      "name": "Justin Hood",
+      "country": "ENG",
+      "seed": null,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 5,
+      "slot": 12,
+      "drawPos": 76,
+      "name": "Daniel Larsson",
+      "country": "SWE",
+      "seed": null,
+      "qualifier": true,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 5,
+      "slot": 13,
+      "drawPos": 77,
+      "name": "Gary Anderson",
+      "country": "SCO",
+      "seed": 18,
+      "qualifier": false,
+      "avg": 93.94,
+      "score": 3
+    },
+    {
+      "section": 5,
+      "slot": 14,
+      "drawPos": 78,
+      "name": "Jurjen van der Velde",
+      "country": "NED",
+      "seed": null,
+      "qualifier": false,
+      "avg": 77.89,
+      "score": 0
+    },
+    {
+      "section": 5,
+      "slot": 15,
+      "drawPos": 79,
+      "name": "Michael Smith",
+      "country": "ENG",
+      "seed": null,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 5,
+      "slot": 16,
+      "drawPos": 80,
+      "name": "Brody Klinge",
+      "country": "AUS",
+      "seed": null,
+      "qualifier": true,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 6,
+      "slot": 1,
+      "drawPos": 81,
+      "name": "Ross Smith",
+      "country": "ENG",
+      "seed": 7,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 6,
+      "slot": 2,
+      "drawPos": 82,
+      "name": "Rusty-Jake Rodriguez",
+      "country": "AUT",
+      "seed": null,
+      "qualifier": true,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 6,
+      "slot": 3,
+      "drawPos": 83,
+      "name": "Rob Owen",
+      "country": "WAL",
+      "seed": null,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 6,
+      "slot": 4,
+      "drawPos": 84,
+      "name": "David Cameron",
+      "country": "CAN",
+      "seed": null,
+      "qualifier": true,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 6,
+      "slot": 5,
+      "drawPos": 85,
+      "name": "Niels Zonneveld",
+      "country": "NED",
+      "seed": 26,
+      "qualifier": false,
+      "avg": 97.73,
+      "score": 3
+    },
+    {
+      "section": 6,
+      "slot": 6,
+      "drawPos": 86,
+      "name": "Gary Mawson",
+      "country": "USA",
+      "seed": null,
+      "qualifier": true,
+      "avg": 86.42,
+      "score": 0
+    },
+    {
+      "section": 6,
+      "slot": 7,
+      "drawPos": 87,
+      "name": "Madars Razma",
+      "country": "LVA",
+      "seed": null,
+      "qualifier": false,
+      "avg": 85.23,
+      "score": 1
+    },
+    {
+      "section": 6,
+      "slot": 8,
+      "drawPos": 88,
+      "name": "Paolo Nebrida",
+      "country": "PHL",
+      "seed": null,
+      "qualifier": true,
+      "avg": 87.22,
+      "score": 3
+    },
+    {
+      "section": 6,
+      "slot": 9,
+      "drawPos": 89,
+      "name": "Stephen Bunting",
+      "country": "ENG",
+      "seed": 10,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 6,
+      "slot": 10,
+      "drawPos": 90,
+      "name": "Motomu Sakai",
+      "country": "JPN",
+      "seed": null,
+      "qualifier": true,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 6,
+      "slot": 11,
+      "drawPos": 91,
+      "name": "Lukas Wenig",
+      "country": "GER",
+      "seed": null,
+      "qualifier": false,
+      "avg": 82.42,
+      "score": 3
+    },
+    {
+      "section": 6,
+      "slot": 12,
+      "drawPos": 92,
+      "name": "Vicky Pruim",
+      "country": "SWE",
+      "seed": null,
+      "qualifier": true,
+      "avg": 75.31,
+      "score": 0
+    },
+    {
+      "section": 6,
+      "slot": 13,
+      "drawPos": 93,
+      "name": "Dirk van Duijvenbode",
+      "country": "NED",
+      "seed": 23,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 6,
+      "slot": 14,
+      "drawPos": 94,
+      "name": "Rudie van Staden",
+      "country": "RSA",
+      "seed": null,
+      "qualifier": true,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 6,
+      "slot": 15,
+      "drawPos": 95,
+      "name": "Raymond van Barneveld",
+      "country": "NED",
+      "seed": null,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 6,
+      "slot": 16,
+      "drawPos": 96,
+      "name": "Gemma Hayter",
+      "country": "ENG",
+      "seed": null,
+      "qualifier": true,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 7,
+      "slot": 1,
+      "drawPos": 97,
+      "name": "Gerwyn Price",
+      "country": "WAL",
+      "seed": 3,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 7,
+      "slot": 2,
+      "drawPos": 98,
+      "name": "Raymond Smith",
+      "country": "AUS",
+      "seed": null,
+      "qualifier": true,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 7,
+      "slot": 3,
+      "drawPos": 99,
+      "name": "Alan Soutar",
+      "country": "SCO",
+      "seed": null,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 7,
+      "slot": 4,
+      "drawPos": 100,
+      "name": "Alexander Merkx",
+      "country": "NED",
+      "seed": null,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 7,
+      "slot": 5,
+      "drawPos": 101,
+      "name": "Niko Springer",
+      "country": "GER",
+      "seed": 30,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 7,
+      "slot": 6,
+      "drawPos": 102,
+      "name": "Tom Bissell",
+      "country": "ENG",
+      "seed": null,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 7,
+      "slot": 7,
+      "drawPos": 103,
+      "name": "Brendan Dolan",
+      "country": "IRL",
+      "seed": null,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 7,
+      "slot": 8,
+      "drawPos": 104,
+      "name": "Ryuta Arihara",
+      "country": "JPN",
+      "seed": null,
+      "qualifier": true,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 7,
+      "slot": 9,
+      "drawPos": 105,
+      "name": "Ryan Searle",
+      "country": "ENG",
+      "seed": 14,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 7,
+      "slot": 10,
+      "drawPos": 106,
+      "name": "Tom Sykes",
+      "country": "ENG",
+      "seed": null,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 7,
+      "slot": 11,
+      "drawPos": 107,
+      "name": "Mickey Mansell",
+      "country": "IRL",
+      "seed": null,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 7,
+      "slot": 12,
+      "drawPos": 108,
+      "name": "Cam Crabtree",
+      "country": "ENG",
+      "seed": null,
+      "qualifier": true,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 7,
+      "slot": 13,
+      "drawPos": 109,
+      "name": "Luke Woodhouse",
+      "country": "ENG",
+      "seed": 19,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 7,
+      "slot": 14,
+      "drawPos": 110,
+      "name": "Ben Robb",
+      "country": "NZL",
+      "seed": null,
+      "qualifier": true,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 7,
+      "slot": 15,
+      "drawPos": 111,
+      "name": "Richard Veenstra",
+      "country": "NED",
+      "seed": null,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 7,
+      "slot": 16,
+      "drawPos": 112,
+      "name": "Man Lok Leung",
+      "country": "HKG",
+      "seed": null,
+      "qualifier": true,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 8,
+      "slot": 1,
+      "drawPos": 113,
+      "name": "Michael van Gerwen",
+      "country": "NED",
+      "seed": 6,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 8,
+      "slot": 2,
+      "drawPos": 114,
+      "name": "José Marques",
+      "country": "POR",
+      "seed": null,
+      "qualifier": true,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 8,
+      "slot": 3,
+      "drawPos": 115,
+      "name": "Keane Barry",
+      "country": "IRL",
+      "seed": null,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 8,
+      "slot": 4,
+      "drawPos": 116,
+      "name": "Fallon Sherrock",
+      "country": "ENG",
+      "seed": null,
+      "qualifier": true,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 8,
+      "slot": 5,
+      "drawPos": 117,
+      "name": "Ryan Joyce",
+      "country": "ENG",
+      "seed": 27,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 8,
+      "slot": 6,
+      "drawPos": 118,
+      "name": "Leon Weber",
+      "country": "GER",
+      "seed": null,
+      "qualifier": true,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 8,
+      "slot": 7,
+      "drawPos": 119,
+      "name": "Mike De Decker",
+      "country": "BEL",
+      "seed": null,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 8,
+      "slot": 8,
+      "drawPos": 120,
+      "name": "Nitin Kumar",
+      "country": "IND",
+      "seed": null,
+      "qualifier": true,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 8,
+      "slot": 9,
+      "drawPos": 121,
+      "name": "Wessel Nijman",
+      "country": "NED",
+      "seed": 11,
+      "qualifier": false,
+      "avg": 95.55,
+      "score": 3
+    },
+    {
+      "section": 8,
+      "slot": 10,
+      "drawPos": 122,
+      "name": "Jamai van den Herik",
+      "country": "NED",
+      "seed": null,
+      "qualifier": true,
+      "avg": 93.05,
+      "score": 2
+    },
+    {
+      "section": 8,
+      "slot": 11,
+      "drawPos": 123,
+      "name": "Max Hopp",
+      "country": "GER",
+      "seed": null,
+      "qualifier": false,
+      "avg": 97.73,
+      "score": 3
+    },
+    {
+      "section": 8,
+      "slot": 12,
+      "drawPos": 124,
+      "name": "Greg Ritchie",
+      "country": "SCO",
+      "seed": null,
+      "qualifier": true,
+      "avg": 93.94,
+      "score": 2
+    },
+    {
+      "section": 8,
+      "slot": 13,
+      "drawPos": 125,
+      "name": "Damon Heta",
+      "country": "AUS",
+      "seed": 22,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 8,
+      "slot": 14,
+      "drawPos": 126,
+      "name": "Anton Östlund",
+      "country": "SWE",
+      "seed": null,
+      "qualifier": true,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 8,
+      "slot": 15,
+      "drawPos": 127,
+      "name": "Dave Chisnall",
+      "country": "ENG",
+      "seed": null,
+      "qualifier": false,
+      "avg": null,
+      "score": null
+    },
+    {
+      "section": 8,
+      "slot": 16,
+      "drawPos": 128,
+      "name": "Lisa Ashton",
+      "country": "ENG",
+      "seed": null,
+      "qualifier": true,
+      "avg": null,
+      "score": null
+    }
+  ],
+  "schedule": [
+    {
+      "dayTitle": "Friday, 11 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 1,
+      "round": 1,
+      "p1Name": "Joe Cullen",
+      "p1Avg": 96.96,
+      "p2Name": "Tommy Morris",
+      "p2Avg": 91.54,
+      "p1Sets": 3,
+      "p2Sets": 1,
+      "sets": [
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "dayTitle": "Friday, 11 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 2,
+      "round": 1,
+      "p1Name": "Max Hopp",
+      "p1Avg": 97.73,
+      "p2Name": "Greg Ritchie",
+      "p2Avg": 93.94,
+      "p1Sets": 3,
+      "p2Sets": 2,
+      "sets": [
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "dayTitle": "Friday, 11 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 3,
+      "round": 1,
+      "p1Name": "Luke Littler",
+      "p1Avg": 102.1,
+      "p2Name": "Christian Kist",
+      "p2Avg": 91.75,
+      "p1Sets": 3,
+      "p2Sets": 0,
+      "sets": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ]
+    },
+    {
+      "dayTitle": "Friday, 11 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 4,
+      "round": 1,
+      "p1Name": "Jeffrey de Graaf",
+      "p1Avg": 94.98,
+      "p2Name": "David Fidler",
+      "p2Avg": 86.31,
+      "p1Sets": 3,
+      "p2Sets": 0,
+      "sets": [
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ]
+    },
+    {
+      "dayTitle": "Saturday, 12 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 5,
+      "round": 1,
+      "p1Name": "Scott Williams",
+      "p1Avg": 93.59,
+      "p2Name": "Jeffrey de Zwaan",
+      "p2Avg": 85.27,
+      "p1Sets": 3,
+      "p2Sets": 0,
+      "sets": [
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "dayTitle": "Saturday, 12 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 6,
+      "round": 1,
+      "p1Name": "Cameron Menzies",
+      "p1Avg": 88.57,
+      "p2Name": "Jack Drayton",
+      "p2Avg": 89.84,
+      "p1Sets": 0,
+      "p2Sets": 3,
+      "sets": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "dayTitle": "Saturday, 12 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 7,
+      "round": 1,
+      "p1Name": "Callan Rydz",
+      "p1Avg": 93.24,
+      "p2Name": "Kaya Baysal",
+      "p2Avg": 92.91,
+      "p1Sets": 3,
+      "p2Sets": 0,
+      "sets": [
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ]
+    },
+    {
+      "dayTitle": "Saturday, 12 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 8,
+      "round": 1,
+      "p1Name": "Wessel Nijman",
+      "p1Avg": 95.55,
+      "p2Name": "Jamai van den Herik",
+      "p2Avg": 93.05,
+      "p1Sets": 3,
+      "p2Sets": 2,
+      "sets": [
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "dayTitle": "Saturday, 12 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 9,
+      "round": 1,
+      "p1Name": "Maik Kuivenhoven",
+      "p1Avg": 83.49,
+      "p2Name": "Adam Sevada",
+      "p2Avg": 87.51,
+      "p1Sets": 2,
+      "p2Sets": 3,
+      "sets": [
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "dayTitle": "Saturday, 12 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 10,
+      "round": 1,
+      "p1Name": "Niels Zonneveld",
+      "p1Avg": 97.73,
+      "p2Name": "Gary Mawson",
+      "p2Avg": 86.42,
+      "p1Sets": 3,
+      "p2Sets": 0,
+      "sets": [
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "dayTitle": "Saturday, 12 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 11,
+      "round": 1,
+      "p1Name": "James Wade",
+      "p1Avg": 83.34,
+      "p2Name": "Beau Greaves",
+      "p2Avg": 94.81,
+      "p1Sets": 0,
+      "p2Sets": 3,
+      "sets": [
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "dayTitle": "Saturday, 12 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 12,
+      "round": 1,
+      "p1Name": "Gabriel Clemens",
+      "p1Avg": 89.86,
+      "p2Name": "Mal Cuming",
+      "p2Avg": 92.18,
+      "p1Sets": 3,
+      "p2Sets": 2,
+      "sets": [
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          5,
+          3
+        ]
+      ]
+    },
+    {
+      "dayTitle": "Sunday, 13 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 13,
+      "round": 1,
+      "p1Name": "Ian White",
+      "p1Avg": 96.39,
+      "p2Name": "Kam Weng Cheng",
+      "p2Avg": 85.97,
+      "p1Sets": 3,
+      "p2Sets": 0,
+      "sets": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ]
+    },
+    {
+      "dayTitle": "Sunday, 13 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 14,
+      "round": 1,
+      "p1Name": "Connor Scutt",
+      "p1Avg": 100.1,
+      "p2Name": "Carl Wilson",
+      "p2Avg": 80.76,
+      "p1Sets": 3,
+      "p2Sets": 1,
+      "sets": [
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "dayTitle": "Sunday, 13 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 15,
+      "round": 1,
+      "p1Name": "Andrew Gilding",
+      "p1Avg": 96.58,
+      "p2Name": "Lok Yin Lee",
+      "p2Avg": 84.91,
+      "p1Sets": 3,
+      "p2Sets": 0,
+      "sets": [
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "dayTitle": "Sunday, 13 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 16,
+      "round": 1,
+      "p1Name": "Chris Dobey",
+      "p1Avg": 96.58,
+      "p2Name": "Cor Dekker",
+      "p2Avg": 91.98,
+      "p1Sets": 2,
+      "p2Sets": 3,
+      "sets": [
+        [
+          3,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ]
+    },
+    {
+      "dayTitle": "Sunday, 13 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 17,
+      "round": 1,
+      "p1Name": "Madars Razma",
+      "p1Avg": 85.23,
+      "p2Name": "Paolo Nebrida",
+      "p2Avg": 87.22,
+      "p1Sets": 1,
+      "p2Sets": 3,
+      "sets": [
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "dayTitle": "Sunday, 13 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 18,
+      "round": 1,
+      "p1Name": "Lukas Wenig",
+      "p1Avg": 82.42,
+      "p2Name": "Vicky Pruim",
+      "p2Avg": 75.31,
+      "p1Sets": 3,
+      "p2Sets": 0,
+      "sets": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "dayTitle": "Sunday, 13 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 19,
+      "round": 1,
+      "p1Name": "Gian van Veen",
+      "p1Avg": 100.95,
+      "p2Name": "Fred Krueger",
+      "p2Avg": 78.02,
+      "p1Sets": 3,
+      "p2Sets": 0,
+      "sets": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "dayTitle": "Sunday, 13 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 20,
+      "round": 1,
+      "p1Name": "Gary Anderson",
+      "p1Avg": 93.94,
+      "p2Name": "Jurjen van der Velde",
+      "p2Avg": 77.89,
+      "p1Sets": 3,
+      "p2Sets": 0,
+      "sets": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "dayTitle": "Monday, 14 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 21,
+      "round": 1,
+      "p1Name": "Kim Huybrechts",
+      "p1Avg": null,
+      "p2Name": "Haruki Muramatsu",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Monday, 14 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 22,
+      "round": 1,
+      "p1Name": "Rob Cross",
+      "p1Avg": null,
+      "p2Name": "Derek Coulson",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Monday, 14 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 23,
+      "round": 1,
+      "p1Name": "Ross Smith",
+      "p1Avg": null,
+      "p2Name": "Rusty-Jake Rodriguez",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Monday, 14 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 24,
+      "round": 1,
+      "p1Name": "Michael Smith",
+      "p1Avg": null,
+      "p2Name": "Brody Klinge",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Tuesday, 15 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 25,
+      "round": 1,
+      "p1Name": "Justin Hood",
+      "p1Avg": null,
+      "p2Name": "Daniel Larsson",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Tuesday, 15 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 26,
+      "round": 1,
+      "p1Name": "Daryl Gurney",
+      "p1Avg": null,
+      "p2Name": "András Borbély",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Tuesday, 15 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 27,
+      "round": 1,
+      "p1Name": "Alan Soutar",
+      "p1Avg": null,
+      "p2Name": "Alexander Merkx",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Tuesday, 15 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 28,
+      "round": 1,
+      "p1Name": "Ryan Searle",
+      "p1Avg": null,
+      "p2Name": "Tom Sykes",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Tuesday, 15 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 29,
+      "round": 1,
+      "p1Name": "Cristo Reyes",
+      "p1Avg": null,
+      "p2Name": "Archie Self",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Tuesday, 15 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 30,
+      "round": 1,
+      "p1Name": "James Hurrell",
+      "p1Avg": null,
+      "p2Name": "Charlie Manby",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Tuesday, 15 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 31,
+      "round": 1,
+      "p1Name": "Jonny Clayton",
+      "p1Avg": null,
+      "p2Name": "Joe Hunt",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Tuesday, 15 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 32,
+      "round": 1,
+      "p1Name": "Damon Heta",
+      "p1Avg": null,
+      "p2Name": "Anton Ostlund",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Wednesday, 16 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 33,
+      "round": 1,
+      "p1Name": "Sebastian Białecki",
+      "p1Avg": null,
+      "p2Name": "Christian Perez",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Wednesday, 16 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 34,
+      "round": 1,
+      "p1Name": "Rob Owen",
+      "p1Avg": null,
+      "p2Name": "David Cameron",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Wednesday, 16 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 35,
+      "round": 1,
+      "p1Name": "Kevin Doets",
+      "p1Avg": null,
+      "p2Name": "Dawid Herberg",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Wednesday, 16 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 36,
+      "round": 1,
+      "p1Name": "Josh Rock",
+      "p1Avg": null,
+      "p2Name": "Adam Gawlas",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Wednesday, 16 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 37,
+      "round": 1,
+      "p1Name": "Karel Sedláček",
+      "p1Avg": null,
+      "p2Name": "David Munyua",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Wednesday, 16 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 38,
+      "round": 1,
+      "p1Name": "Raymond van Barneveld",
+      "p1Avg": null,
+      "p2Name": "Gemma Hayter",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Wednesday, 16 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 39,
+      "round": 1,
+      "p1Name": "Luke Humphries",
+      "p1Avg": null,
+      "p2Name": "Owen Bates",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Wednesday, 16 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 40,
+      "round": 1,
+      "p1Name": "Niko Springer",
+      "p1Avg": null,
+      "p2Name": "Tom Bissell",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Thursday, 17 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 41,
+      "round": 1,
+      "p1Name": "Mensur Suljović",
+      "p1Avg": null,
+      "p2Name": "Stef Kosters",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Thursday, 17 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 42,
+      "round": 1,
+      "p1Name": "Ritchie Edhouse",
+      "p1Avg": null,
+      "p2Name": "Darius Labanauskas",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Thursday, 17 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 43,
+      "round": 1,
+      "p1Name": "Dirk van Duijvenbode",
+      "p1Avg": null,
+      "p2Name": "Rudie van Staden",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Thursday, 17 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 44,
+      "round": 1,
+      "p1Name": "Stephen Bunting",
+      "p1Avg": null,
+      "p2Name": "Motomu Sakai",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Thursday, 17 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 45,
+      "round": 1,
+      "p1Name": "Bradley Brooks",
+      "p1Avg": null,
+      "p2Name": "Paul Krohne",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Thursday, 17 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 46,
+      "round": 1,
+      "p1Name": "Jermaine Wattimena",
+      "p1Avg": null,
+      "p2Name": "Jesús Salate",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Thursday, 17 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 47,
+      "round": 1,
+      "p1Name": "Gerwyn Price",
+      "p1Avg": null,
+      "p2Name": "Raymond Smith",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Thursday, 17 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 48,
+      "round": 1,
+      "p1Name": "Ricky Evans",
+      "p1Avg": null,
+      "p2Name": "Darryl Pilgrim",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Friday, 18 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 49,
+      "round": 1,
+      "p1Name": "Brendan Dolan",
+      "p1Avg": null,
+      "p2Name": "Ryuta Arihara",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Friday, 18 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 50,
+      "round": 1,
+      "p1Name": "Ryan Joyce",
+      "p1Avg": null,
+      "p2Name": "Leon Weber",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Friday, 18 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 51,
+      "round": 1,
+      "p1Name": "Peter Wright",
+      "p1Avg": null,
+      "p2Name": "Henry Coates",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Friday, 18 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 52,
+      "round": 1,
+      "p1Name": "Martin Schindler",
+      "p1Avg": null,
+      "p2Name": "Mario Vandenbogaerde",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Friday, 18 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 53,
+      "round": 1,
+      "p1Name": "Mickey Mansell",
+      "p1Avg": null,
+      "p2Name": "Cam Crabtree",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Friday, 18 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 54,
+      "round": 1,
+      "p1Name": "Keane Barry",
+      "p1Avg": null,
+      "p2Name": "Fallon Sherrock",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Friday, 18 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 55,
+      "round": 1,
+      "p1Name": "Michael van Gerwen",
+      "p1Avg": null,
+      "p2Name": "José Marques",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Friday, 18 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 56,
+      "round": 1,
+      "p1Name": "William O'Connor",
+      "p1Avg": null,
+      "p2Name": "Lihao Wen",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Saturday, 19 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 57,
+      "round": 1,
+      "p1Name": "Richard Veenstra",
+      "p1Avg": null,
+      "p2Name": "Man Lok Leung",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Saturday, 19 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 58,
+      "round": 1,
+      "p1Name": "Dave Chisnall",
+      "p1Avg": null,
+      "p2Name": "Lisa Ashton",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Saturday, 19 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 59,
+      "round": 1,
+      "p1Name": "Krzysztof Ratajski",
+      "p1Avg": null,
+      "p2Name": "Jim Long",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Saturday, 19 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 60,
+      "round": 1,
+      "p1Name": "Danny Noppert",
+      "p1Avg": null,
+      "p2Name": "Brayden Hall",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Saturday, 19 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 61,
+      "round": 1,
+      "p1Name": "Mike De Decker",
+      "p1Avg": null,
+      "p2Name": "Nitin Kumar",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Saturday, 19 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 62,
+      "round": 1,
+      "p1Name": "Ricardo Pietreczko",
+      "p1Avg": null,
+      "p2Name": "Daniel Klose",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Saturday, 19 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 63,
+      "round": 1,
+      "p1Name": "Nathan Aspinall",
+      "p1Avg": null,
+      "p2Name": "Jimmy van Schie",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Saturday, 19 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 64,
+      "round": 1,
+      "p1Name": "Luke Woodhouse",
+      "p1Avg": null,
+      "p2Name": "Ben Robb",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Sunday, 20 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 65,
+      "round": 2,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Sunday, 20 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 66,
+      "round": 2,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Sunday, 20 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 67,
+      "round": 2,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Sunday, 20 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 68,
+      "round": 2,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Sunday, 20 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 69,
+      "round": 2,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Sunday, 20 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 70,
+      "round": 2,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Sunday, 20 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 71,
+      "round": 2,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Sunday, 20 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 72,
+      "round": 2,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Monday, 21 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 73,
+      "round": 2,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Monday, 21 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 74,
+      "round": 2,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Monday, 21 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 75,
+      "round": 2,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Monday, 21 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 76,
+      "round": 2,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Monday, 21 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 77,
+      "round": 2,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Monday, 21 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 78,
+      "round": 2,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Monday, 21 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 79,
+      "round": 2,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Monday, 21 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 80,
+      "round": 2,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Tuesday, 22 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 81,
+      "round": 2,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Tuesday, 22 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 82,
+      "round": 2,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Tuesday, 22 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 83,
+      "round": 2,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Tuesday, 22 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 84,
+      "round": 2,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Tuesday, 22 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 85,
+      "round": 2,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Tuesday, 22 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 86,
+      "round": 2,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Tuesday, 22 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 87,
+      "round": 2,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Tuesday, 22 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 88,
+      "round": 2,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Wednesday, 23 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 89,
+      "round": 2,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Wednesday, 23 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 90,
+      "round": 2,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Wednesday, 23 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 91,
+      "round": 2,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Wednesday, 23 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 92,
+      "round": 2,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Wednesday, 23 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 93,
+      "round": 2,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Wednesday, 23 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 94,
+      "round": 2,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Wednesday, 23 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 95,
+      "round": 2,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Wednesday, 23 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 96,
+      "round": 2,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Sunday, 27 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 97,
+      "round": 3,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Sunday, 27 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 98,
+      "round": 3,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Sunday, 27 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 99,
+      "round": 3,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Sunday, 27 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 100,
+      "round": 3,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Sunday, 27 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 101,
+      "round": 3,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Sunday, 27 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 102,
+      "round": 3,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Monday, 28 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 103,
+      "round": 3,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Monday, 28 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 104,
+      "round": 3,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Monday, 28 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 105,
+      "round": 3,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Monday, 28 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 106,
+      "round": 3,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Monday, 28 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 107,
+      "round": 3,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Monday, 28 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 108,
+      "round": 3,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Tuesday, 29 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 109,
+      "round": 3,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Tuesday, 29 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 110,
+      "round": 3,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Tuesday, 29 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 111,
+      "round": 3,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Tuesday, 29 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 112,
+      "round": 3,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Tuesday, 29 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 114,
+      "round": 3,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Wednesday, 30 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 115,
+      "round": 4,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Wednesday, 30 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 116,
+      "round": 4,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Wednesday, 30 December 2026",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 117,
+      "round": 4,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Wednesday, 30 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 118,
+      "round": 4,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Wednesday, 30 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 119,
+      "round": 4,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Wednesday, 30 December 2026",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 120,
+      "round": 4,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Friday, 1 January 2027",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 121,
+      "round": 5,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Friday, 1 January 2027",
+      "sessionLabel": "Afternoon session (12:30 GMT)",
+      "matchNo": 122,
+      "round": 5,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Friday, 1 January 2027",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 123,
+      "round": 5,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Friday, 1 January 2027",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 124,
+      "round": 5,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Saturday, 2 January 2027",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 125,
+      "round": 6,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Saturday, 2 January 2027",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 126,
+      "round": 6,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    },
+    {
+      "dayTitle": "Sunday, 3 January 2027",
+      "sessionLabel": "Evening session (19:00 GMT)",
+      "matchNo": 127,
+      "round": 7,
+      "p1Name": "style=\"text-align:center;\" |",
+      "p1Avg": null,
+      "p2Name": "style=\"text-align:center;\" |",
+      "p2Avg": null,
+      "p1Sets": null,
+      "p2Sets": null,
+      "sets": []
+    }
+  ]
+}

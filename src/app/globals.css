@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+:root {
+  --arena-bg: #070a0d;
+  --arena-surface: #0e1419;
+  --arena-elevated: #141c23;
+  --arena-border: rgba(255, 255, 255, 0.08);
+  --emerald-deep: #00843d;
+  --emerald-bright: #00c853;
+  --gold-trophy: #d4af37;
+  --gold-light: #f0d068;
+  --live-red: #ef4444;
+}
+
+@theme inline {
+  --color-background: var(--arena-bg);
+  --color-foreground: #f1f5f9;
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+html {
+  color-scheme: dark;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--arena-bg);
+  background-image:
+    radial-gradient(ellipse 80% 45% at 50% -10%, rgba(0, 132, 61, 0.2), transparent 70%),
+    radial-gradient(ellipse 45% 30% at 85% 0%, rgba(212, 175, 55, 0.08), transparent 65%);
+  background-attachment: fixed;
+  color: #f1f5f9;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes livePulse {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(0.85);
+  }
+}
+
+.animate-live-dot {
+  animation: livePulse 1.4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Clean custom dark scrollbars for horizontal bracket & tables */
+.arena-scroll::-webkit-scrollbar {
+  height: 8px;
+  width: 8px;
+}
+
+.arena-scroll::-webkit-scrollbar-track {
+  background: #0b1014;
+  border-radius: 9999px;
+}
+
+.arena-scroll::-webkit-scrollbar-thumb {
+  background: #23303b;
+  border-radius: 9999px;
+}
+
+.arena-scroll::-webkit-scrollbar-thumb:hover {
+  background: #00843d;
+}

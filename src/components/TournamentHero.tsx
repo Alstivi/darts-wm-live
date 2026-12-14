@@ -1,7 +1,8 @@
 "use client";
 
-import { AlertTriangle, Award, Flame, MapPin, Target, Trophy, Users } from "lucide-react";
+import { AlertTriangle, Award, Flame, MapPin, Target, Trophy } from "lucide-react";
 import { DataMode, TournamentSummary } from "@/types/tournament";
+import { CountryFlag } from "./CountryFlag";
 
 interface TournamentHeroProps {
   tournament: TournamentSummary;
@@ -140,8 +141,8 @@ export function TournamentHero({
             className="min-w-0 overflow-hidden rounded-xl bg-black/25 px-3 py-3 text-left ring-1 ring-white/[0.05] transition hover:bg-white/[0.04] hover:ring-[#00C853]/40 sm:px-3.5"
           >
             <div className="flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-normal text-slate-400 sm:text-[11px] sm:tracking-wider">
-              <Users className="h-3.5 w-3.5 shrink-0 text-[#F0D068]" />
-              <span className="truncate">🇩🇪 Deutsche</span>
+              <CountryFlag code="GER" title="Deutschland" size="xs" />
+              <span className="truncate">Deutsche</span>
             </div>
             <div className="mt-1 flex items-baseline gap-1.5 tabular-nums">
               <span className="shrink-0 text-lg font-bold text-white sm:text-xl">{tournament.germanPlayersRemaining}</span>

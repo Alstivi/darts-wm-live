@@ -5,6 +5,7 @@ import { Award, Crown, Music, Sparkles, Target, Trophy, X } from "lucide-react";
 import { getCheckoutSuggestion } from "@/lib/checkout-table";
 import { formatCheckoutStat, formatDeDecimal } from "@/lib/format";
 import { MatchData, PlayerInfo } from "@/types/tournament";
+import { CountryFlag } from "./CountryFlag";
 
 interface MatchDetailModalProps {
   match: MatchData | null;
@@ -41,7 +42,7 @@ function StatCompareBar({
               ? highlightGold
                 ? "font-extrabold text-[#F0D068]"
                 : "font-extrabold text-[#4ADE80]"
-              : "font-semibold text-slate-300"
+              : "font-semibold text-slate-200"
           }`}
         >
           {leftDisplay}
@@ -55,7 +56,7 @@ function StatCompareBar({
               ? highlightGold
                 ? "font-extrabold text-[#F0D068]"
                 : "font-extrabold text-[#4ADE80]"
-              : "font-semibold text-slate-300"
+              : "font-semibold text-slate-200"
           }`}
         >
           {rightDisplay}
@@ -87,19 +88,15 @@ function StatCompareBar({
   );
 }
 
-function PlayerFactsCard({ player, alignRight }: { player: PlayerInfo; alignRight?: boolean }) {
+function PlayerFactsCard({ player }: { player: PlayerInfo }) {
   return (
-    <div
-      className={`rounded-2xl border border-white/[0.07] bg-white/[0.025] p-4 ${
-        alignRight ? "sm:text-right" : ""
-      }`}
-    >
-      <div className={`flex items-center gap-2.5 ${alignRight ? "sm:flex-row-reverse" : ""}`}>
-        <span className="text-2xl leading-none">{player.flag}</span>
+    <div className="rounded-2xl border border-white/[0.07] bg-white/[0.025] p-4">
+      <div className="flex items-center gap-2.5">
+        <CountryFlag code={player.country} title={player.countryNameDe} size="lg" />
         <div className="min-w-0">
-          <div className={`flex items-center gap-1.5 ${alignRight ? "sm:justify-end" : ""}`}>
+          <div className="flex items-center gap-1.5">
             <h4 className="truncate text-sm font-bold text-white">{player.name}</h4>
-            {player.isDefendingChampion && <Crown className="h-4 w-4 text-[#D4AF37]" />}
+            {player.isDefendingChampion && <Crown className="h-4 w-4 shrink-0 text-[#D4AF37]" />}
           </div>
           <p className="text-xs text-slate-400">
             {player.countryNameDe}
@@ -109,7 +106,7 @@ function PlayerFactsCard({ player, alignRight }: { player: PlayerInfo; alignRigh
       </div>
 
       <dl className="mt-3.5 space-y-2 border-t border-white/[0.06] pt-3 text-xs">
-        <div className={`flex items-center justify-between gap-2 ${alignRight ? "sm:flex-row-reverse" : ""}`}>
+        <div className="flex items-center justify-between gap-2">
           <dt className="text-slate-400">Setzliste / Status</dt>
           <dd className="font-semibold text-white tabular-nums">
             {player.seed != null
@@ -119,7 +116,7 @@ function PlayerFactsCard({ player, alignRight }: { player: PlayerInfo; alignRigh
                 : "Pro Tour Qualifikant"}
           </dd>
         </div>
-        <div className={`flex items-center justify-between gap-2 ${alignRight ? "sm:flex-row-reverse" : ""}`}>
+        <div className="flex items-center justify-between gap-2">
           <dt className="inline-flex items-center gap-1 text-slate-400">
             <Music className="h-3 w-3 text-[#00C853]" /> Walk-on
           </dt>
@@ -127,11 +124,11 @@ function PlayerFactsCard({ player, alignRight }: { player: PlayerInfo; alignRigh
             {player.walkOnSong ?? "PDC Arena Theme"}
           </dd>
         </div>
-        <div className={`flex items-start justify-between gap-2 ${alignRight ? "sm:flex-row-reverse" : ""}`}>
+        <div className="flex items-start justify-between gap-2">
           <dt className="inline-flex shrink-0 items-center gap-1 text-slate-400">
             <Award className="h-3 w-3 text-[#D4AF37]" /> Bestleistung
           </dt>
-          <dd className="font-medium text-[#F0D068]">
+          <dd className="text-right font-medium text-[#F0D068]">
             {player.bestWorldResult ?? "PDC WM 2026/27 Teilnehmer"}
           </dd>
         </div>
@@ -216,7 +213,7 @@ export function MatchDetailModal({ match, onClose }: MatchDetailModalProps) {
               {/* Player 1 */}
               <div className="min-w-0">
                 <div className="flex items-center gap-2">
-                  <span className="text-xl sm:text-2xl">{p1?.flag ?? "🎯"}</span>
+                  {p1 && <CountryFlag code={p1.country} title={p1.countryNameDe} size="md" />}
                   {p1?.seed != null && (
                     <span className="rounded bg-white/[0.08] px-1.5 py-0.5 font-mono text-[11px] font-bold text-slate-300 tabular-nums">
                       #{p1.seed}
@@ -241,11 +238,11 @@ export function MatchDetailModal({ match, onClose }: MatchDetailModalProps) {
               {/* Center Sets & Live Legs */}
               <div className="text-center">
                 <div className="font-mono text-3xl font-extrabold tracking-tight text-white tabular-nums sm:text-4xl">
-                  <span className={match.winner === 1 ? "text-[#4ADE80]" : ""}>
+                  <span className={match.winner === 1 ? "text-[#4ADE80]" : "text-white"}>
                     {match.status === "upcoming" ? "–" : match.p1Sets}
                   </span>
                   <span className="mx-2 text-slate-500">:</span>
-                  <span className={match.winner === 2 ? "text-[#4ADE80]" : ""}>
+                  <span className={match.winner === 2 ? "text-[#4ADE80]" : "text-white"}>
                     {match.status === "upcoming" ? "–" : match.p2Sets}
                   </span>
                 </div>
@@ -262,15 +259,15 @@ export function MatchDetailModal({ match, onClose }: MatchDetailModalProps) {
                 )}
               </div>
 
-              {/* Player 2 */}
+              {/* Player 2 (Flag strictly BEFORE name) */}
               <div className="min-w-0 text-right">
                 <div className="flex items-center justify-end gap-2">
+                  {p2 && <CountryFlag code={p2.country} title={p2.countryNameDe} size="md" />}
                   {p2?.seed != null && (
                     <span className="rounded bg-white/[0.08] px-1.5 py-0.5 font-mono text-[11px] font-bold text-slate-300 tabular-nums">
                       #{p2.seed}
                     </span>
                   )}
-                  <span className="text-xl sm:text-2xl">{p2?.flag ?? "🎯"}</span>
                 </div>
                 <p
                   className={`mt-1.5 truncate text-base font-extrabold sm:text-xl ${
@@ -397,8 +394,8 @@ export function MatchDetailModal({ match, onClose }: MatchDetailModalProps) {
                 />
                 <StatCompareBar
                   label="Höchstes Checkout (High Finish)"
-                  leftDisplay={stats.player1.highestCheckout > 0 ? String(stats.player1.highestCheckout) : "–"}
-                  rightDisplay={stats.player2.highestCheckout > 0 ? String(stats.player2.highestCheckout) : "–"}
+                  leftDisplay={stats.player1.highestCheckout > 0 ? String(stats.player1.highestCheckout) : "0"}
+                  rightDisplay={stats.player2.highestCheckout > 0 ? String(stats.player2.highestCheckout) : "0"}
                   leftValue={stats.player1.highestCheckout}
                   rightValue={stats.player2.highestCheckout}
                   highlightGold
@@ -458,7 +455,10 @@ export function MatchDetailModal({ match, onClose }: MatchDetailModalProps) {
                   <tbody className="divide-y divide-white/[0.06]">
                     <tr>
                       <td className="py-2.5 pr-3 font-semibold text-white">
-                        {p1.flag} {p1.name}
+                        <span className="inline-flex items-center gap-2">
+                          <CountryFlag code={p1.country} title={p1.countryNameDe} size="xs" />
+                          <span>{p1.name}</span>
+                        </span>
                       </td>
                       {match.sets.map((s) => (
                         <td
@@ -468,7 +468,7 @@ export function MatchDetailModal({ match, onClose }: MatchDetailModalProps) {
                               ? "font-extrabold text-[#4ADE80]"
                               : s.winner == null
                                 ? "font-bold text-[#F0D068]"
-                                : "text-slate-400"
+                                : "font-semibold text-slate-300"
                           }`}
                         >
                           {s.p1Legs}
@@ -480,7 +480,10 @@ export function MatchDetailModal({ match, onClose }: MatchDetailModalProps) {
                     </tr>
                     <tr>
                       <td className="py-2.5 pr-3 font-semibold text-white">
-                        {p2.flag} {p2.name}
+                        <span className="inline-flex items-center gap-2">
+                          <CountryFlag code={p2.country} title={p2.countryNameDe} size="xs" />
+                          <span>{p2.name}</span>
+                        </span>
                       </td>
                       {match.sets.map((s) => (
                         <td
@@ -490,7 +493,7 @@ export function MatchDetailModal({ match, onClose }: MatchDetailModalProps) {
                               ? "font-extrabold text-[#4ADE80]"
                               : s.winner == null
                                 ? "font-bold text-[#F0D068]"
-                                : "text-slate-400"
+                                : "font-semibold text-slate-300"
                           }`}
                         >
                           {s.p2Legs}
@@ -519,9 +522,9 @@ export function MatchDetailModal({ match, onClose }: MatchDetailModalProps) {
                   </div>
                 )}
                 {p2 ? (
-                  <PlayerFactsCard player={p2} alignRight />
+                  <PlayerFactsCard player={p2} />
                 ) : (
-                  <div className="rounded-2xl border border-dashed border-white/[0.1] p-4 text-xs text-slate-500 sm:text-right">
+                  <div className="rounded-2xl border border-dashed border-white/[0.1] p-4 text-xs text-slate-500">
                     Spieler 2 wird in der Vorrunde ermittelt.
                   </div>
                 )}

@@ -4,6 +4,7 @@ import { useMemo, useState } from "react";
 import { CalendarDays, Crown, Filter, GitBranch, List, Moon, Search, Sun, X } from "lucide-react";
 import { formatDeDecimal } from "@/lib/format";
 import { MatchData, MatchStatus } from "@/types/tournament";
+import { CountryFlag } from "./CountryFlag";
 
 interface ScheduleViewProps {
   matches: MatchData[];
@@ -183,7 +184,8 @@ export function ScheduleView({
                 : "bg-white/[0.05] text-slate-200 ring-1 ring-white/[0.09] hover:bg-white/[0.1]"
             }`}
           >
-            <span>🇩🇪 Deutsche Spieler</span>
+            <CountryFlag code="GER" title="Deutschland" size="xs" />
+            <span>Deutsche Spieler</span>
           </button>
         </div>
 
@@ -193,7 +195,7 @@ export function ScheduleView({
             {(
               [
                 { id: "all", label: "Alle Status" },
-                { id: "live", label: "🔴 Live" },
+                { id: "live", label: "Live" },
                 { id: "finished", label: "Beendet" },
                 { id: "upcoming", label: "Anstehend" },
               ] as const
@@ -203,12 +205,13 @@ export function ScheduleView({
                 id={`schedule-status-${st.id}`}
                 type="button"
                 onClick={() => setStatusFilter(st.id)}
-                className={`rounded-lg px-3 py-1.5 text-xs font-semibold transition ${
+                className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold transition ${
                   statusFilter === st.id
                     ? "bg-[#00843D] text-white"
                     : "bg-white/[0.04] text-slate-300 hover:bg-white/[0.09]"
                 }`}
               >
+                {st.id === "live" && <span className="h-2 w-2 rounded-full bg-[#EF4444]" />}
                 {st.label}
               </button>
             ))}
@@ -295,12 +298,21 @@ export function ScheduleView({
                             )}
                           </div>
 
-                          {/* Player 1 */}
-                          <div className="flex items-center justify-between gap-2 sm:justify-end sm:text-right">
-                            <div className="min-w-0">
+                          {/* Player 1 – Flag ALWAYS BEFORE name */}
+                          <div className="flex min-w-0 items-center justify-start gap-2 sm:justify-end">
+                            <div className="min-w-0 sm:text-right">
                               <div className="flex items-center gap-1.5 sm:justify-end">
-                                {m.player1?.isDefendingChampion && (
-                                  <Crown className="h-3.5 w-3.5 text-[#D4AF37]" />
+                                {m.player1 && (
+                                  <CountryFlag
+                                    code={m.player1.country}
+                                    title={m.player1.countryNameDe}
+                                    size="sm"
+                                  />
+                                )}
+                                {m.player1?.seed != null && (
+                                  <span className="font-mono text-[10px] text-slate-400 tabular-nums">
+                                    ({m.player1.seed})
+                                  </span>
                                 )}
                                 <span
                                   className={`truncate text-sm ${
@@ -313,12 +325,9 @@ export function ScheduleView({
                                 >
                                   {m.player1?.name ?? "TBD"}
                                 </span>
-                                {m.player1?.seed != null && (
-                                  <span className="font-mono text-[10px] text-slate-400 tabular-nums">
-                                    ({m.player1.seed})
-                                  </span>
+                                {m.player1?.isDefendingChampion && (
+                                  <Crown className="h-3.5 w-3.5 shrink-0 text-[#D4AF37]" />
                                 )}
-                                <span className="text-base leading-none">{m.player1?.flag ?? "🎯"}</span>
                               </div>
                               {m.stats && (
                                 <p className="font-mono text-[11px] text-slate-400 tabular-nums">
@@ -328,7 +337,7 @@ export function ScheduleView({
                             </div>
                           </div>
 
-                          {/* Score Center */}
+                          {/* Score Center – always shows 0 on 3:0 */}
                           <div className="flex items-center justify-center">
                             {m.status === "upcoming" ? (
                               <span className="rounded-lg bg-white/[0.05] px-3 py-1 font-mono text-xs font-semibold text-slate-400 tabular-nums">
@@ -342,18 +351,28 @@ export function ScheduleView({
                                     : "bg-black/40 text-white ring-1 ring-white/[0.08]"
                                 }`}
                               >
-                                <span className={m.winner === 1 ? "text-[#4ADE80]" : ""}>{m.p1Sets}</span>
+                                <span className={m.winner === 1 ? "text-[#4ADE80]" : "text-slate-200"}>
+                                  {m.p1Sets}
+                                </span>
                                 <span className="mx-1 text-slate-500">:</span>
-                                <span className={m.winner === 2 ? "text-[#4ADE80]" : ""}>{m.p2Sets}</span>
+                                <span className={m.winner === 2 ? "text-[#4ADE80]" : "text-slate-200"}>
+                                  {m.p2Sets}
+                                </span>
                               </div>
                             )}
                           </div>
 
-                          {/* Player 2 */}
-                          <div className="flex items-center justify-between gap-2">
+                          {/* Player 2 – Flag ALWAYS BEFORE name */}
+                          <div className="flex min-w-0 items-center justify-start gap-2">
                             <div className="min-w-0">
                               <div className="flex items-center gap-1.5">
-                                <span className="text-base leading-none">{m.player2?.flag ?? "🎯"}</span>
+                                {m.player2 && (
+                                  <CountryFlag
+                                    code={m.player2.country}
+                                    title={m.player2.countryNameDe}
+                                    size="sm"
+                                  />
+                                )}
                                 {m.player2?.seed != null && (
                                   <span className="font-mono text-[10px] text-slate-400 tabular-nums">
                                     ({m.player2.seed})
@@ -371,7 +390,7 @@ export function ScheduleView({
                                   {m.player2?.name ?? "TBD"}
                                 </span>
                                 {m.player2?.isDefendingChampion && (
-                                  <Crown className="h-3.5 w-3.5 text-[#D4AF37]" />
+                                  <Crown className="h-3.5 w-3.5 shrink-0 text-[#D4AF37]" />
                                 )}
                               </div>
                               {m.stats && (
@@ -384,7 +403,7 @@ export function ScheduleView({
 
                           {/* Right Action Tag */}
                           <div className="hidden justify-end sm:flex">
-                            <span className="rounded-lg bg-white/[0.04] px-2.5 py-1 text-[11px] font-semibold text-slate-300 transition group-hover:text-white">
+                            <span className="rounded-lg bg-white/[0.04] px-2.5 py-1 text-[11px] font-semibold text-slate-300">
                               {m.stats ? "Statistiken →" : "Vorschau →"}
                             </span>
                           </div>

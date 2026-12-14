@@ -4,6 +4,7 @@ import { ArrowRight, BarChart3, CheckCircle2, Clock, Crown, Flame, Target } from
 import { getCheckoutSuggestion } from "@/lib/checkout-table";
 import { formatCheckoutStat, formatDeDecimal } from "@/lib/format";
 import { MatchData, PlayerInfo } from "@/types/tournament";
+import { CountryFlag } from "./CountryFlag";
 
 interface LiveMatchCenterProps {
   matches: MatchData[];
@@ -24,13 +25,11 @@ function PlayerNameCell({
   return (
     <div className="flex min-w-0 items-center gap-2">
       <div className="relative shrink-0">
-        <span className="text-base leading-none" aria-hidden="true">
-          {player.flag}
-        </span>
+        <CountryFlag code={player.country} title={player.countryNameDe} size="md" />
         {isThrowing && (
           <span
             title="Hat Anwurf (Throw)"
-            className="absolute -bottom-0.5 -right-0.5 h-2 w-2 rounded-full bg-[#00E676] ring-2 ring-[#0E1419]"
+            className="absolute -bottom-1 -right-1 h-2.5 w-2.5 rounded-full bg-[#00E676] ring-2 ring-[#0E1419]"
           />
         )}
       </div>
@@ -150,7 +149,7 @@ function LiveMatchCard({
                     stats.player1.lastVisit === 180 ? "text-[#F0D068]" : "text-slate-400"
                   }`}
                 >
-                  {stats.player1.lastVisit === 180 ? "🔥 180!" : `L: ${stats.player1.lastVisit}`}
+                  {stats.player1.lastVisit === 180 ? "180!" : `L: ${stats.player1.lastVisit}`}
                 </div>
               )}
             </div>
@@ -188,7 +187,7 @@ function LiveMatchCard({
                     stats.player2.lastVisit === 180 ? "text-[#F0D068]" : "text-slate-400"
                   }`}
                 >
-                  {stats.player2.lastVisit === 180 ? "🔥 180!" : `L: ${stats.player2.lastVisit}`}
+                  {stats.player2.lastVisit === 180 ? "180!" : `L: ${stats.player2.lastVisit}`}
                 </div>
               )}
             </div>
@@ -355,7 +354,7 @@ export function LiveMatchCenter({
                   ].map((row, i) => (
                     <div key={i} className="flex items-center justify-between gap-2">
                       <div className="flex min-w-0 items-center gap-2">
-                        <span className="text-sm">{row.p.flag}</span>
+                        <CountryFlag code={row.p.country} title={row.p.countryNameDe} size="sm" />
                         {row.p.seed != null && (
                           <span className="font-mono text-[10px] text-slate-400 tabular-nums">
                             ({row.p.seed})
@@ -363,7 +362,7 @@ export function LiveMatchCenter({
                         )}
                         <span
                           className={`truncate text-sm ${
-                            row.won ? "font-bold text-white" : "font-medium text-slate-400"
+                            row.won ? "font-bold text-white" : "font-medium text-slate-300"
                           }`}
                         >
                           {row.p.name}
@@ -377,7 +376,7 @@ export function LiveMatchCenter({
                         )}
                         <span
                           className={`w-5 text-right font-mono text-base font-extrabold ${
-                            row.won ? "text-[#4ADE80]" : "text-slate-500"
+                            row.won ? "text-[#4ADE80]" : "text-slate-300"
                           }`}
                         >
                           {row.sets}
@@ -416,8 +415,9 @@ export function LiveMatchCenter({
         <div className="min-w-0 overflow-hidden rounded-2xl border border-white/[0.08] bg-[#0E1419] p-4 sm:p-5">
           <div className="mb-4 flex items-center justify-between gap-2">
             <div className="min-w-0">
-              <h3 className="truncate text-sm font-bold text-white sm:text-base">
-                🇩🇪 Deutsche Teilnehmer (9 Starter)
+              <h3 className="flex items-center gap-2 truncate text-sm font-bold text-white sm:text-base">
+                <CountryFlag code="GER" title="Deutschland" size="sm" />
+                <span className="truncate">Deutsche Teilnehmer (9 Starter)</span>
               </h3>
               <p className="text-xs text-slate-400">Alle Erstrunden-Partien der DTB-Profis auf einen Blick</p>
             </div>
@@ -440,15 +440,19 @@ export function LiveMatchCenter({
                   className="flex w-full min-w-0 items-center justify-between gap-2.5 rounded-xl bg-white/[0.025] px-3 py-2.5 text-left transition hover:bg-white/[0.06]"
                 >
                   <div className="min-w-0 flex-1">
-                    <div className="flex flex-wrap items-center gap-x-1.5 text-xs font-semibold text-white">
-                      <span>{m.player1.flag}</span>
-                      <span className={m.player1.country === "GER" ? "text-[#F0D068]" : ""}>
-                        {m.player1.name}
+                    <div className="flex flex-wrap items-center gap-x-1.5 gap-y-0.5 text-xs font-semibold text-white">
+                      <span className="inline-flex items-center gap-1.5">
+                        <CountryFlag code={m.player1.country} title={m.player1.countryNameDe} size="xs" />
+                        <span className={m.player1.country === "GER" ? "text-[#F0D068]" : ""}>
+                          {m.player1.name}
+                        </span>
                       </span>
                       <span className="text-slate-500">vs.</span>
-                      <span>{m.player2.flag}</span>
-                      <span className={m.player2.country === "GER" ? "text-[#F0D068]" : ""}>
-                        {m.player2.name}
+                      <span className="inline-flex items-center gap-1.5">
+                        <CountryFlag code={m.player2.country} title={m.player2.countryNameDe} size="xs" />
+                        <span className={m.player2.country === "GER" ? "text-[#F0D068]" : ""}>
+                          {m.player2.name}
+                        </span>
                       </span>
                     </div>
                     <p className="mt-0.5 truncate text-[11px] text-slate-400">
@@ -507,12 +511,16 @@ export function LiveMatchCenter({
                   className="flex w-full min-w-0 items-center justify-between gap-2.5 rounded-xl bg-white/[0.025] px-3 py-2.5 text-left transition hover:bg-white/[0.06]"
                 >
                   <div className="min-w-0 flex-1">
-                    <div className="flex flex-wrap items-center gap-x-1.5 text-xs font-semibold text-white">
-                      <span>{m.player1.flag}</span>
-                      <span>{m.player1.name}</span>
+                    <div className="flex flex-wrap items-center gap-x-1.5 gap-y-0.5 text-xs font-semibold text-white">
+                      <span className="inline-flex items-center gap-1.5">
+                        <CountryFlag code={m.player1.country} title={m.player1.countryNameDe} size="xs" />
+                        <span>{m.player1.name}</span>
+                      </span>
                       <span className="text-slate-500">vs.</span>
-                      <span>{m.player2.flag}</span>
-                      <span>{m.player2.name}</span>
+                      <span className="inline-flex items-center gap-1.5">
+                        <CountryFlag code={m.player2.country} title={m.player2.countryNameDe} size="xs" />
+                        <span>{m.player2.name}</span>
+                      </span>
                     </div>
                     <p className="mt-0.5 truncate text-[11px] text-slate-400">
                       {m.roundLabel} · {m.dayLabel}
@@ -531,3 +539,4 @@ export function LiveMatchCenter({
     </div>
   );
 }
+
